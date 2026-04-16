@@ -1,0 +1,14 @@
+{
+  "name": "e-commerce-monorepo",
+  "version": "1.0.0",
+  "description": "E-Commerce backend and socket testing monorepo",
+  "private": true,
+  "workspaces": [
+    "Backend",
+    "Socket_Testing"
+  ],
+  "scripts": {
+    "dev:backend": "npm run dev -w Backend",
+    "test:socket": "node Socket_Testing/test-socket.js"
+  }
+}
